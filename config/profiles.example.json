@@ -1,0 +1,42 @@
+{
+  "profiles": {
+    "pg_local": {
+      "db_type": "postgresql",
+      "host": "127.0.0.1",
+      "port": 5432,
+      "database": "app_db",
+      "user": "readonly_user",
+      "password_env": "PG_PASS",
+      "schemas": ["public"],
+      "table_allowlist": [],
+      "table_blocklist": [],
+      "baseline_file": "",
+      "batch_size": 200,
+      "max_workers": 4,
+      "retry_count": 2,
+      "retry_backoff_ms": 300,
+      "connect_timeout_seconds": 10,
+      "shard_count": 1,
+      "shard_parallel_workers": 0
+    },
+    "mysql_local": {
+      "db_type": "mysql",
+      "host": "127.0.0.1",
+      "port": 3306,
+      "database": "app_db",
+      "user": "readonly_user",
+      "password_env": "MYSQL_PASS",
+      "schemas": ["app_db"],
+      "table_allowlist": [],
+      "table_blocklist": [],
+      "baseline_file": "",
+      "batch_size": 200,
+      "max_workers": 4,
+      "retry_count": 2,
+      "retry_backoff_ms": 300,
+      "connect_timeout_seconds": 10,
+      "shard_count": 1,
+      "shard_parallel_workers": 0
+    }
+  }
+}
